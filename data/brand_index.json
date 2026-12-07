@@ -1,0 +1,256 @@
+{
+  "dataset": "VintageToys.io Open Vintage Toy Reference & Market Value Index",
+  "updated": "2026-12-07",
+  "license": "CC-BY-4.0",
+  "source_url": "https://vintagetoys.io/pages/vintage-toy-price-index",
+  "total_cataloged_releases": 50651,
+  "total_indexed_brands": 234,
+  "brands": [
+    {
+      "brand": "LEGO",
+      "era_start": 1949,
+      "era_end": 2027,
+      "cataloged_releases": 20369,
+      "sub_lines": 24,
+      "canonical_url": "https://vintagetoys.io/collections/lego"
+    },
+    {
+      "brand": "King & Country",
+      "era_start": 1983,
+      "era_end": 2026,
+      "cataloged_releases": 5028,
+      "sub_lines": 32,
+      "loose_median_usd": 75.0,
+      "mib_median_usd": 96.5,
+      "sealed_median_usd": 69.0,
+      "comps_analyzed": 863,
+      "canonical_url": "https://vintagetoys.io/collections/king-and-country"
+    },
+    {
+      "brand": "Galoob Micro Machines",
+      "era_start": 1986,
+      "era_end": 2023,
+      "cataloged_releases": 4939,
+      "sub_lines": 12,
+      "loose_median_usd": 16.5,
+      "mib_median_usd": 26.97,
+      "sealed_median_usd": 30.0,
+      "comps_analyzed": 80,
+      "canonical_url": "https://vintagetoys.io/collections/micro-machines"
+    },
+    {
+      "brand": "W. Britain / Britains",
+      "era_start": 1893,
+      "era_end": 2026,
+      "cataloged_releases": 2904,
+      "sub_lines": 22,
+      "loose_median_usd": 40.0,
+      "mib_median_usd": 49.0,
+      "sealed_median_usd": 48.0,
+      "comps_analyzed": 7190,
+      "canonical_url": "https://vintagetoys.io/collections/britains-toy-soldiers"
+    },
+    {
+      "brand": "Hot Wheels",
+      "era_start": 1968,
+      "era_end": 2026,
+      "cataloged_releases": 2833,
+      "sub_lines": 8,
+      "canonical_url": "https://vintagetoys.io/collections/hot-wheels"
+    },
+    {
+      "brand": "ERTL",
+      "era_start": 1945,
+      "era_end": 2027,
+      "cataloged_releases": 2638,
+      "sub_lines": 5,
+      "canonical_url": "https://vintagetoys.io/collections/ertl"
+    },
+    {
+      "brand": "Lionel Model Trains",
+      "era_start": 1926,
+      "era_end": 2026,
+      "cataloged_releases": 2472,
+      "sub_lines": 10,
+      "loose_median_usd": 34.24,
+      "sealed_median_usd": 21.06,
+      "comps_analyzed": 184,
+      "canonical_url": "https://vintagetoys.io/collections/lionel-trains"
+    },
+    {
+      "brand": "SpecCast",
+      "era_start": 1950,
+      "era_end": 2027,
+      "cataloged_releases": 631,
+      "sub_lines": 2,
+      "canonical_url": "https://vintagetoys.io/collections/spec-cast"
+    },
+    {
+      "brand": "Thomas Gunn Miniatures",
+      "era_start": 2009,
+      "era_end": 2026,
+      "cataloged_releases": 526,
+      "sub_lines": 4,
+      "canonical_url": "https://vintagetoys.io/collections/thomas-gunn-miniatures"
+    },
+    {
+      "brand": "Tarmac Works",
+      "era_start": 2017,
+      "era_end": 2026,
+      "cataloged_releases": 505,
+      "sub_lines": 2,
+      "canonical_url": "https://vintagetoys.io/collections/tarmac-works"
+    },
+    {
+      "brand": "Matchbox",
+      "era_start": 1953,
+      "era_end": 2026,
+      "cataloged_releases": 469,
+      "sub_lines": 8,
+      "canonical_url": "https://vintagetoys.io/collections/matchbox"
+    },
+    {
+      "brand": "Winross",
+      "era_start": 1960,
+      "era_end": 2004,
+      "cataloged_releases": 411,
+      "sub_lines": 7,
+      "canonical_url": "https://vintagetoys.io/collections/winross"
+    },
+    {
+      "brand": "Erector & Meccano",
+      "era_start": 1913,
+      "era_end": 2026,
+      "cataloged_releases": 363,
+      "sub_lines": 5,
+      "canonical_url": "https://vintagetoys.io/collections/erector-meccano"
+    },
+    {
+      "brand": "Die-Cast Promotions (DCP)",
+      "era_start": 2003,
+      "era_end": 2026,
+      "cataloged_releases": 335,
+      "sub_lines": 2,
+      "canonical_url": "https://vintagetoys.io/collections/dcp-diecast-promotions"
+    },
+    {
+      "brand": "Lemax Villages",
+      "era_start": 1990,
+      "era_end": 2026,
+      "cataloged_releases": 330,
+      "sub_lines": 6,
+      "loose_median_usd": 24.11,
+      "mib_median_usd": 49.99,
+      "sealed_median_usd": 40.0,
+      "comps_analyzed": 766,
+      "canonical_url": "https://vintagetoys.io/collections/lemax"
+    },
+    {
+      "brand": "GreenLight Collectibles",
+      "era_start": 1969,
+      "era_end": 2026,
+      "cataloged_releases": 254,
+      "sub_lines": 5,
+      "canonical_url": "https://vintagetoys.io/collections/greenlight-collectibles"
+    },
+    {
+      "brand": "Diecast Masters",
+      "era_start": 2015,
+      "era_end": 2026,
+      "cataloged_releases": 250,
+      "sub_lines": 2,
+      "canonical_url": "https://vintagetoys.io/collections/diecast-masters"
+    },
+    {
+      "brand": "Mini GT",
+      "era_start": 2018,
+      "era_end": 2026,
+      "cataloged_releases": 218,
+      "sub_lines": 2,
+      "canonical_url": "https://vintagetoys.io/collections/mini-gt"
+    },
+    {
+      "brand": "Schleich",
+      "era_start": 1965,
+      "era_end": 2026,
+      "cataloged_releases": 203,
+      "sub_lines": 4,
+      "canonical_url": "https://vintagetoys.io/collections/schleich"
+    },
+    {
+      "brand": "M2 Machines",
+      "era_start": 1968,
+      "era_end": 2026,
+      "cataloged_releases": 163,
+      "sub_lines": 4,
+      "canonical_url": "https://vintagetoys.io/collections/m2-machines"
+    },
+    {
+      "brand": "K'NEX",
+      "era_start": 1992,
+      "era_end": 2026,
+      "cataloged_releases": 157,
+      "sub_lines": 6,
+      "canonical_url": "https://vintagetoys.io/collections/knex"
+    },
+    {
+      "brand": "Hess Toy Trucks",
+      "era_start": 1964,
+      "era_end": 2026,
+      "cataloged_releases": 124,
+      "sub_lines": 4,
+      "loose_median_usd": 20.24,
+      "mib_median_usd": 25.62,
+      "sealed_median_usd": 34.99,
+      "comps_analyzed": 1097,
+      "canonical_url": "https://vintagetoys.io/collections/hess-trucks"
+    },
+    {
+      "brand": "Corgi",
+      "era_start": 1956,
+      "era_end": 2026,
+      "cataloged_releases": 123,
+      "sub_lines": 7,
+      "loose_median_usd": 60.96,
+      "mib_median_usd": 79.67,
+      "comps_analyzed": 118,
+      "canonical_url": "https://vintagetoys.io/collections/corgi"
+    },
+    {
+      "brand": "Kaido House",
+      "era_start": 2021,
+      "era_end": 2026,
+      "cataloged_releases": 116,
+      "sub_lines": 1,
+      "canonical_url": "https://vintagetoys.io/collections/kaido-house"
+    },
+    {
+      "brand": "Playmobil",
+      "era_start": 1974,
+      "era_end": 2026,
+      "cataloged_releases": 110,
+      "sub_lines": 5,
+      "canonical_url": "https://vintagetoys.io/collections/playmobil"
+    },
+    {
+      "brand": "Bachmann Trains",
+      "era_start": 1833,
+      "era_end": 2026,
+      "cataloged_releases": 92,
+      "sub_lines": 8,
+      "loose_median_usd": 143.72,
+      "mib_median_usd": 185.0,
+      "sealed_median_usd": 66.49,
+      "comps_analyzed": 72,
+      "canonical_url": "https://vintagetoys.io/collections/bachmann"
+    },
+    {
+      "brand": "Hornby Model Railways",
+      "era_start": 1920,
+      "era_end": 2026,
+      "cataloged_releases": 74,
+      "sub_lines": 4,
+      "canonical_url": "https://vintagetoys.io/collections/hornby"
+    }
+  ]
+}
