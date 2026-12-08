@@ -1,28 +1,31 @@
-brand,era_start,era_end,cataloged_releases,sub_lines,loose_median_usd,mib_median_usd,sealed_median_usd,comps_analyzed,canonical_url
-LEGO,1949,2027,20369,24,,,,,https://vintagetoys.io/collections/lego
-King & Country,1983,2026,5028,32,75.0,96.5,69.0,863,https://vintagetoys.io/collections/king-and-country
-Galoob Micro Machines,1986,2023,4939,12,16.5,26.97,30.0,80,https://vintagetoys.io/collections/micro-machines
-W. Britain / Britains,1893,2026,2904,22,40.0,49.0,48.0,7190,https://vintagetoys.io/collections/britains-toy-soldiers
-Hot Wheels,1968,2026,2833,8,,,,,https://vintagetoys.io/collections/hot-wheels
-ERTL,1945,2027,2638,5,,,,,https://vintagetoys.io/collections/ertl
-Lionel Model Trains,1926,2026,2472,10,34.24,,21.06,184,https://vintagetoys.io/collections/lionel-trains
-SpecCast,1950,2027,631,2,,,,,https://vintagetoys.io/collections/spec-cast
-Thomas Gunn Miniatures,2009,2026,526,4,,,,,https://vintagetoys.io/collections/thomas-gunn-miniatures
-Tarmac Works,2017,2026,505,2,,,,,https://vintagetoys.io/collections/tarmac-works
-Matchbox,1953,2026,469,8,,,,,https://vintagetoys.io/collections/matchbox
-Winross,1960,2004,411,7,,,,,https://vintagetoys.io/collections/winross
-Erector & Meccano,1913,2026,363,5,,,,,https://vintagetoys.io/collections/erector-meccano
-Die-Cast Promotions (DCP),2003,2026,335,2,,,,,https://vintagetoys.io/collections/dcp-diecast-promotions
-Lemax Villages,1990,2026,330,6,24.11,49.99,40.0,766,https://vintagetoys.io/collections/lemax
-GreenLight Collectibles,1969,2026,254,5,,,,,https://vintagetoys.io/collections/greenlight-collectibles
-Diecast Masters,2015,2026,250,2,,,,,https://vintagetoys.io/collections/diecast-masters
-Mini GT,2018,2026,218,2,,,,,https://vintagetoys.io/collections/mini-gt
-Schleich,1965,2026,203,4,,,,,https://vintagetoys.io/collections/schleich
-M2 Machines,1968,2026,163,4,,,,,https://vintagetoys.io/collections/m2-machines
-K'NEX,1992,2026,157,6,,,,,https://vintagetoys.io/collections/knex
-Hess Toy Trucks,1964,2026,124,4,20.24,25.62,34.99,1097,https://vintagetoys.io/collections/hess-trucks
-Corgi,1956,2026,123,7,60.96,79.67,,118,https://vintagetoys.io/collections/corgi
-Kaido House,2021,2026,116,1,,,,,https://vintagetoys.io/collections/kaido-house
-Playmobil,1974,2026,110,5,,,,,https://vintagetoys.io/collections/playmobil
-Bachmann Trains,1833,2026,92,8,143.72,185.0,66.49,72,https://vintagetoys.io/collections/bachmann
-Hornby Model Railways,1920,2026,74,4,,,,,https://vintagetoys.io/collections/hornby
+brand,era,cataloged_releases,valued_releases,loose_median_usd,mib_median_usd,sealed_median_usd,price_guide_url,archive_collection_url
+Britains,1893 to 2026,2904,638,40.0,49.48,48.0,https://vintagetoys.io/pages/w-britain-toy-soldiers-price-guide,https://vintagetoys.io/collections/britains-toy-soldiers
+Galoob Micro Machines,1986 to 2023,4939,251,15.28,42.86,34.99,https://vintagetoys.io/pages/micro-machines-price-guide,https://vintagetoys.io/collections/micro-machines
+LEGO,1949 to 2027,20369,167,39.99,67.0,95.25,https://vintagetoys.io/pages/lego-price-guide,https://vintagetoys.io/collections/lego
+American Girl,1986 to 2026,836,151,60.0,145.31,102.49,https://vintagetoys.io/pages/american-girl-price-guide,https://vintagetoys.io/collections/american-girl
+King & Country,1983 to 2026,5028,143,62.15,73.31,64.58,https://vintagetoys.io/pages/king-and-country-price-guide,https://vintagetoys.io/collections/king-and-country
+Lemax,1990 to 2026,578,103,24.11,49.99,40.0,https://vintagetoys.io/pages/lemax-village-price-guide,https://vintagetoys.io/collections/lemax
+Lionel,1926 to 2026,2472,97,74.74,509.99,149.0,https://vintagetoys.io/pages/lionel-trains-price-guide,https://vintagetoys.io/collections/lionel-trains
+Hot Wheels,1968 to 2026,2833,87,69.99,91.0,47.48,https://vintagetoys.io/pages/hot-wheels-price-guide,https://vintagetoys.io/collections/hot-wheels
+Hess,1964 to 2026,124,80,18.98,26.39,32.99,https://vintagetoys.io/pages/hess-toy-truck-price-guide,https://vintagetoys.io/collections/hess-trucks
+Barbie,1959 to 2026,988,66,39.95,134.87,95.5,https://vintagetoys.io/pages/vintage-toy-price-index,https://vintagetoys.io/collections/barbie
+Monster High,2010 to 2026,284,60,30.0,178.88,114.99,https://vintagetoys.io/pages/vintage-toy-price-index,https://vintagetoys.io/collections/monster-high
+ERTL,1945 to 2027,2636,57,88.0,97.19,130.0,https://vintagetoys.io/pages/vintage-toy-price-index,https://vintagetoys.io/collections/ertl
+Matchbox,1953 to 2026,469,51,12.0,12.98,28.75,https://vintagetoys.io/pages/vintage-toy-price-index,https://vintagetoys.io/collections/matchbox
+Erector & Meccano,1913 to 2026,800,50,23.42,25.5,43.42,https://vintagetoys.io/pages/vintage-toy-price-index,https://vintagetoys.io/collections/erector-meccano
+Breyer,1950 to 2025,147,50,19.0,98.74,26.75,https://vintagetoys.io/pages/vintage-toy-price-index,https://vintagetoys.io/collections/breyer
+K-Line,1985 to 2006,121,45,24.88,27.49,23.67,https://vintagetoys.io/pages/vintage-toy-price-index,https://vintagetoys.io/collections/k-line
+Playmobil,1974 to 2026,110,45,10.46,28.18,34.99,https://vintagetoys.io/pages/vintage-toy-price-index,https://vintagetoys.io/collections/playmobil
+Bachmann,1952 to 2026,92,45,67.47,36.13,139.92,https://vintagetoys.io/pages/vintage-toy-price-index,https://vintagetoys.io/collections/bachmann
+Ever After High,2013 to 2017,84,45,31.0,200.0,120.0,https://vintagetoys.io/pages/vintage-toy-price-index,https://vintagetoys.io/collections/ever-after-high
+Corgi,1956 to 2026,255,40,49.95,107.12,53.57,https://vintagetoys.io/pages/vintage-toy-price-index,https://vintagetoys.io/collections/corgi
+Hornby,1920 to 2026,180,40,88.83,46.62,187.47,https://vintagetoys.io/pages/vintage-toy-price-index,https://vintagetoys.io/collections/hornby
+Transformers,1984 to 2026,272,18,17.47,75.0,15.78,https://vintagetoys.io/pages/vintage-toy-price-index,https://vintagetoys.io/collections/transformers
+Tonka,1947 to 2026,18,18,38.09,214.99,62.02,https://vintagetoys.io/pages/vintage-toy-price-index,https://vintagetoys.io/collections/tonka
+Dinky,1934 to 1979,66,17,56.52,75.69,17.98,https://vintagetoys.io/pages/vintage-toy-price-index,https://vintagetoys.io/collections/dinky
+G.I. Joe,1964 to 2026,257,15,8.98,,19.98,https://vintagetoys.io/pages/vintage-toy-price-index,https://vintagetoys.io/collections/gi-joe
+Polly Pocket,1989 to 2026,113,13,26.95,,57.68,https://vintagetoys.io/pages/vintage-toy-price-index,https://vintagetoys.io/collections/polly-pocket
+Bratz,2001 to 2026,118,12,51.99,60.0,152.49,https://vintagetoys.io/pages/vintage-toy-price-index,https://vintagetoys.io/collections/bratz
+Hasbro Micro Machines,2015 to 2023,32,11,16.26,,19.99,https://vintagetoys.io/pages/micro-machines-price-guide,https://vintagetoys.io/collections/micro-machines
+Fisher-Price,1938 to 2026,54,8,27.47,169.97,24.91,https://vintagetoys.io/pages/vintage-toy-price-index,https://vintagetoys.io/collections/fisher-price
+Rainbow High & Shadow High,2020 to 2026,45,8,14.5,45.0,34.28,https://vintagetoys.io/pages/vintage-toy-price-index,https://vintagetoys.io/collections/rainbow-high

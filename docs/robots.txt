@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mv3marketing.github.io/vintage-toy-reference-dataset/sitemap.xml
